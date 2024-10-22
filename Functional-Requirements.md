@@ -17,6 +17,11 @@
 | FR15               | The system shall allow users to specify which clothing pieces are included in each outfit.                        | High         |
 | FR16               | The system shall allow users to see which clothing pieces are included in each outfit.                            | High         |
 | FR17               | The system shall suggest outfits to users based on real-time weather conditions retrieved from a weather API.      | High         |
+| FR17.1               | The system shall retrieve real-time weather data for the user’s current location from a weather API.      | High         |
+| FR17.2               | The system shall allow users to configure clothing tags that align with different weather conditions (e.g., "warm," "cold," "rainy").      | High         |
+| FR17.3               | The system shall match available outfits with the current weather conditions based on pre-defined tags.      | High         |
+| FR17.4               | The system shall exclude outfits containing unavailable clothing pieces (e.g., dirty or borrowed) when generating weather-based suggestions.      | Medium         |
+| FR17.5               | The system shall allow users to override weather-based suggestions with manual outfit selections.      | High         |
 | FR18               | The system shall allow users to log in using an external authentication service.                                  | High         |
 | FR19               | The system shall allow users to add other users to their friends list.                                            | Medium       |
 | FR20               | The system shall allow users to accept friend requests from other users.                                          | Medium       |

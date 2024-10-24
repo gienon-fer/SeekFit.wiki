@@ -35,7 +35,7 @@
 | FR17.5 | The system shall allow users to override weather-based suggestions with manual outfit selections. | High |
 | FR18 | The system shall allow users to log in using an external authentication service. | High |
 | FR19 | The system shall allow users to add other users to their friends list. | Medium |
-| FR20 | The system shall allow users to accept friend requests from other users. | Medium |
+| FR20 | The system shall allow users to accept or ignore friend requests from other users. | Medium |
 | FR21 | The system shall allow users to browse their friends list. | Medium |
 | FR22 | The system shall provide a real-time social feed where users can see outfits shared by their friends. | Medium |
 | FR23 | The system shall allow users to interact with outfit posts on the social feed by liking and commenting. | Medium |

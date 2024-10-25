@@ -8,8 +8,8 @@
 | FR4 | The system shall allow users to upload photos of complete outfits. | High |
 | FR5 | The system shall provide a gallery view displaying all the user's uploaded clothing pieces. | High |
 | FR6 | The system shall provide a gallery view displaying all the user's uploaded outfits. | High |
-| FR7 | The system shall allow users to add textual descriptions (notes) to their clothing pieces. | Medium |
-| FR8 | The system shall allow users to add textual descriptions (notes) to their outfits. | Medium |
+| FR7 | The system shall allow users to edit textual descriptions (notes) to their clothing pieces. | Medium |
+| FR8 | The system shall allow users to edit textual descriptions (notes) to their outfits. | Medium |
 | FR9 | The system shall allow users to add multiple tags of different categories to their outfits. | High |
 | FR9.1 | The system shall allow users to add multiple predefined weather tags to an outfit. | |
 | FR9.2 | The system shall allow users to add multiple style tags to an outfit. | |
@@ -30,7 +30,7 @@
 | FR17 | The system shall suggest outfits to users based on real-time weather conditions retrieved from a weather API. | High |
 | FR17.1 | The system shall retrieve real-time weather data for the user’s current location from a weather API. | High |
 | FR17.2 | The system shall allow users to configure clothing tags that align with different weather conditions (e.g., "warm," "cold," "rainy"). | High |
-| FR17.3 | The system shall match available outfits with the current weather conditions based on pre-defined tags. | High |
+| FR17.3 | The system shall match available outfits with the current weather conditions based on predefined tags. | High |
 | FR17.4 | The system shall exclude outfits containing unavailable clothing pieces (e.g., dirty or borrowed) when generating weather-based suggestions. | Medium |
 | FR17.5 | The system shall allow users to override weather-based suggestions with manual outfit selections. | High |
 | FR18 | The system shall allow users to log in using an external authentication service. | High |
@@ -53,3 +53,6 @@
 | FR35 | The system shall allow users to upload photos of clothing labels. | Low |
 | FR36 | The system shall automatically fill in clothing care information using AI-powered text recognition. | Low |
 | FR37 | The system shall offer a feature that sorts dirty clothing into washing machine batches based on care information. | Low |
+| FR38 | The system shall allow users to remove uploaded pieces of clothing. | High |
+| FR39 | The system shall allow users to remove uploaded outfits. | High |
+| FR40 | The system shall allow users to remove other users from their friends list. | Medium |

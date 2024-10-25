@@ -23,8 +23,8 @@
 | FR10.5 | The system shall allow users to add multiple predefined color tags to a clothing piece. | |
 | FR11 | The system shall enable users to search for clothing pieces using previously added tags. | High |
 | FR12 | The system shall enable users to search for outfits using previously added tags. | High |
-| FR13 | The system shall provide filtering to exclude outfits that contain clothing pieces tagged as dirty, borrowed, or unavailable. | Medium |
-| FR14 | The system shall enable users to search for outfits based on clothing pieces used in them. | High |
+| ~~FR13~~ | ~~The system shall provide filtering to exclude outfits that contain clothing pieces tagged as dirty, borrowed, or unavailable.~~ | |
+| ~~FR14~~ | ~~The system shall enable users to search for outfits based on clothing pieces used in them.~~ |  |
 | FR15 | The system shall allow users to specify which clothing pieces are included in each outfit. | High |
 | FR16 | The system shall allow users to see which clothing pieces are included in each outfit. | High |
 | FR17 | The system shall suggest outfits to users based on real-time weather conditions retrieved from a weather API. | High |

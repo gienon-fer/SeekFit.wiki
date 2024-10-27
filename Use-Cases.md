@@ -5,3 +5,5 @@ Below is a list of use cases with links to their detailed descriptions.
 |UC1|[Adding clothing piece](https://github.com/TeaWhoYou/SeekFit/wiki/UC1:-Adding-clothing-piece)|
 |UC2|[Adding an outfit](https://github.com/TeaWhoYou/SeekFit/wiki/UC2:-Adding-an-outfit)|
 |UC3|[Filtering items](https://github.com/TeaWhoYou/SeekFit/wiki/UC3:-Filtering-items)|
+|UC4|[Editing clothing pieces](https://github.com/TeaWhoYou/SeekFit/wiki/UC4:-Editing-clothing-pieces)|
+

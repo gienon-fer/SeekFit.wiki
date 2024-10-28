@@ -11,4 +11,5 @@
 | NFR9 | Scrolling through the gallery shall not cause delays longer than 500ms for loading additional items. | Performance |
 | NFR10 | Adding or editing tags to items (outfits or clothing pieces) shall have a response time of less than 1 second per tag operation. | Performance |
 | NFR11 | The system shall be able to handle at least 500 concurrent users uploading photos without performance degradation. | Performance |
-| NF12 | The system should allow the user to create 5 group chats at most. | Capacity |
+| NFR12 | The system should allow the user to create 5 group chats at most. | Capacity |
+| NFR13 | The system should allow the user to plan only 1 outfit for each day. | Capacity | 

@@ -34,25 +34,25 @@
 | FR17.4 | The system shall exclude outfits containing unavailable clothing pieces (e.g., dirty or borrowed) when generating weather-based suggestions. | Medium |
 | FR17.5 | The system shall allow users to override weather-based suggestions with manual outfit selections. | High |
 | FR18 | The system shall allow users to log in using an external authentication service. | High |
-| FR19 | The system shall allow users to add other users to their friends list. | Medium |
-| FR20 | The system shall allow users to accept or ignore friend requests from other users. | Medium |
-| FR21 | The system shall allow users to browse their friends list. | Medium |
-| FR22 | The system shall provide a real-time social feed where users can see outfits shared by their friends. | Medium |
-| FR23 | The system shall allow users to interact with outfit posts on the social feed by liking and commenting. | Medium |
-| FR24 | The system shall send push notifications to users when they receive friend requests. | Medium |
+| FR19 | The system shall allow logged-in users to add other users to their friends list. | Medium |
+| FR20 | The system shall allow logged-in users to accept or decline friend requests from other users. | Medium |
+| FR21 | The system shall allow logged-in users to browse their friends list. | Medium |
+| FR22 | The system shall provide a real-time social feed where logged-in users can see outfits shared by their friends. | Medium |
+| FR23 | The system shall allow logged-in users to interact with outfit posts on the social feed by liking and commenting. | Medium |
+| FR24 | The system shall send push notifications to logged-in users when they receive friend requests. | Medium |
 | FR25 | The system shall allow users to enter and modify their personal measurements (e.g., shoe size, clothing sizes). | Low |
 | FR26 | The system shall allow users to view their stored measurements. | Low |
 | FR27 | The system shall provide a calculator that allows users to look up size chart conversions. | Low |
-| FR28 | The system shall allow users to create a wish list. | Low |
+| FR28 | The system shall allow users to access their wish list. | Low |
 | FR29 | The system shall allow users to add multiple links to items on their wish list. | Low |
 | FR30 | The system shall provide a calendar interface for scheduling outfits on specific days. | Low |
-| FR31 | The system shall provide outfit and clothing suggestions for packing based on trip details provided by the user. | Low |
-| FR32 | The system shall enable users to request borrowing or swapping clothes with users on their friends list. | Low |
+| ~FR31~ | ~The system shall provide outfit and clothing suggestions for packing based on trip details provided by the user.~ | Low |
+| ~FR32~ | ~The system shall enable users to request borrowing or swapping clothes with users on their friends list.~ | Low |
 | FR33 | The system shall allow users to input and edit information about clothing care for each clothing piece. | Low |
 | FR34 | The system shall allow users to access information about clothing care for each clothing piece. | Low |
 | FR35 | The system shall allow users to upload photos of clothing labels. | Low |
 | FR36 | The system shall automatically fill in clothing care information using AI-powered text recognition. | Low |
-| FR37 | The system shall offer a feature that sorts dirty clothing into washing machine batches based on care information. | Low |
-| FR38 | The system shall allow users to remove uploaded pieces of clothing. | High |
-| FR39 | The system shall allow users to remove uploaded outfits. | High |
+| ~FR37~ | ~The system shall offer a feature that sorts dirty clothing into washing machine batches based on care information.~ | Low |
+| ~FR38~ | ~The system shall allow users to remove uploaded pieces of clothing.~ | |
+| FR39 | The system shall allow users to remove any uploaded items. | High |
 | FR40 | The system shall allow users to remove other users from their friends list. | Medium |

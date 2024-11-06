@@ -20,7 +20,7 @@ Shortcuts to use case specifications:
 | **Feature Statement**   ||
 | **Primary Actors**      |User|
 | **Pre-Conditions**      ||
-| **Pre-Conditions**      ||
+| **Main Flow**      ||
 | **Acceptance Criteria** ||
 | **Tech Design**         ||                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
 | **UI/UX Designs**       ||                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
@@ -36,6 +36,7 @@ Shortcuts to use case specifications:
 | **Feature Statement**   ||
 | **Primary Actors**      |User|
 | **Pre-Conditions**      ||
+| **Main Flow**      ||
 | **Acceptance Criteria** ||
 | **Tech Design**         ||                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
 | **UI/UX Designs**       ||                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
@@ -51,6 +52,7 @@ Shortcuts to use case specifications:
 | **Feature Statement**   ||
 | **Primary Actors**      |User|
 | **Pre-Conditions**      ||
+| **Main Flow**      ||
 | **Acceptance Criteria** ||
 | **Tech Design**         ||                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
 | **UI/UX Designs**       ||                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
@@ -65,6 +67,7 @@ Shortcuts to use case specifications:
 | **Feature Statement**   ||
 | **Primary Actors**      |User|
 | **Pre-Conditions**      ||
+| **Main Flow**      ||
 | **Acceptance Criteria** ||
 | **Tech Design**         ||                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
 | **UI/UX Designs**       ||                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
@@ -79,6 +82,7 @@ Shortcuts to use case specifications:
 | **Feature Statement**   ||
 | **Primary Actors**      |User|
 | **Pre-Conditions**      ||
+| **Main Flow**      ||
 | **Acceptance Criteria** ||
 | **Tech Design**         ||                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
 | **UI/UX Designs**       ||                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
@@ -93,6 +97,7 @@ Shortcuts to use case specifications:
 | **Feature Statement**   ||
 | **Primary Actors**      ||
 | **Pre-Conditions**      ||
+| **Main Flow**      ||
 | **Acceptance Criteria** ||
 | **Tech Design**         ||                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
 | **UI/UX Designs**       ||                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
@@ -107,6 +112,7 @@ Shortcuts to use case specifications:
 | **Feature Statement**   ||
 | **Primary Actors**      ||
 | **Pre-Conditions**      ||
+| **Main Flow**      ||
 | **Acceptance Criteria** ||
 | **Tech Design**         ||                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
 | **UI/UX Designs**       ||                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                

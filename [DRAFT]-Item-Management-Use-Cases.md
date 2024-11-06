@@ -2,13 +2,13 @@
 
 Shortcuts to use case specifications:
 
-- [UC - IM1 - Add Item](#uc-gm1---add-item)
-- [UC - IM2 - Edit Item](#uc-gm2---edit-item)
-- [UC - IM3 - Remove Item](#uc-gm3---remove-item)
-- [UC - IM4 - Edit Tags](#uc-gm4---edit-tags)
-- [UC - IM5 - Create New Tag](#uc-gm5---create-new-tag)
-- [UC - IM6 - Edit Text Description](#uc-gm6---edit-text-description)
-- [UC - IM7 - Edit Photo](#uc-gm7---edit-photo)
+- [UC - IM1 - Add Item](#uc-im1---add-item)
+- [UC - IM2 - Edit Item](#uc-im2---edit-item)
+- [UC - IM3 - Remove Item](#uc-im3---remove-item)
+- [UC - IM4 - Edit Tags](#uc-im4---edit-tags)
+- [UC - IM5 - Create New Tag](#uc-im5---create-new-tag)
+- [UC - IM6 - Edit Text Description](#uc-im6---edit-text-description)
+- [UC - IM7 - Edit Photo](#uc-im7---edit-photo)
 ---
 
 ### UC-IM1 - Add Item

@@ -14,11 +14,12 @@ Shortcuts to use case specifications:
 ### UC-IM1 - Add Item
 
 | **Element**             | **Description**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-|-------------------------|---------------|
+|-------------------------|----------------------------------------|
 | **ID**                  ||
-| **Name**                ||
+| **Name**                |Add Item|
 | **Feature Statement**   ||
-| **Primary Actors**      ||
+| **Primary Actors**      |User|
+| **Pre-Conditions**      ||
 | **Pre-Conditions**      ||
 | **Acceptance Criteria** ||
 | **Tech Design**         ||                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
@@ -31,9 +32,9 @@ Shortcuts to use case specifications:
 | **Element**             | **Description**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 |-------------------------|---------------|
 | **ID**                  ||
-| **Name**                ||
+| **Name**                |Edit Item|
 | **Feature Statement**   ||
-| **Primary Actors**      ||
+| **Primary Actors**      |User|
 | **Pre-Conditions**      ||
 | **Acceptance Criteria** ||
 | **Tech Design**         ||                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
@@ -46,9 +47,9 @@ Shortcuts to use case specifications:
 | **Element**             | **Description**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 |-------------------------|---------------|
 | **ID**                  ||
-| **Name**                ||
+| **Name**                |Remove Item|
 | **Feature Statement**   ||
-| **Primary Actors**      ||
+| **Primary Actors**      |User|
 | **Pre-Conditions**      ||
 | **Acceptance Criteria** ||
 | **Tech Design**         ||                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
@@ -60,9 +61,9 @@ Shortcuts to use case specifications:
 | **Element**             | **Description**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 |-------------------------|---------------|
 | **ID**                  ||
-| **Name**                ||
+| **Name**                |Edit Tags|
 | **Feature Statement**   ||
-| **Primary Actors**      ||
+| **Primary Actors**      |User|
 | **Pre-Conditions**      ||
 | **Acceptance Criteria** ||
 | **Tech Design**         ||                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
@@ -74,9 +75,9 @@ Shortcuts to use case specifications:
 | **Element**             | **Description**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 |-------------------------|---------------|
 | **ID**                  ||
-| **Name**                ||
+| **Name**                |Create New Tag|
 | **Feature Statement**   ||
-| **Primary Actors**      ||
+| **Primary Actors**      |User|
 | **Pre-Conditions**      ||
 | **Acceptance Criteria** ||
 | **Tech Design**         ||                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
@@ -88,7 +89,7 @@ Shortcuts to use case specifications:
 | **Element**             | **Description**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 |-------------------------|---------------|
 | **ID**                  ||
-| **Name**                ||
+| **Name**                |Edit Text Description|
 | **Feature Statement**   ||
 | **Primary Actors**      ||
 | **Pre-Conditions**      ||

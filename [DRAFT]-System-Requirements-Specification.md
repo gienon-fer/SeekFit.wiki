@@ -93,7 +93,7 @@ Shortcuts to use case specifications:
 Short description maybe
 
 ## Scheduling outfits use case diagram
-![](https://github.com/TeaWhoYou/SeekFit/blob/main/docs/images/UCD-managing-outfits-in-calendar.jpg)
+![]()
 
 ## Scheduling outfits use case specifications
 

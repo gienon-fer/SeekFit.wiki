@@ -77,7 +77,7 @@ Shortcuts to use case specifications:
 | **Primary Actors**      | User                                  |
 | **Pre-Conditions**      | The item exists in the user’s collection.  The user views information about the item.|
 | **Trigger**             ||
-| **Main Flow**           | 1. System shows existing tags. <br> 2. User modifies the tags as desired. <br> 3. System saves changes. |
+| **Main Flow**           | 1. System shows existing tags. <br> 2. User inputs tag name in search box. Tag list is filtered based on user input. <br> 3. User either selects one from the list or jumps to creating new tag. <br> 4. System saves changes. |
 | **Acceptance Criteria** | The tags appear updated when viewing the item details. |
 | **Tech Design**         | Update tag entries associated with the item in the database. |
 | **UI/UX Designs**       | Edit tags screen with options to add, remove, or change tags. |

@@ -1,3 +1,5 @@
+# Use case specifications
+
 - [UC - SO1 - See Outfit](#uc-so1---see-outfit)
 - [UC - SO2 - Manage Outfit](#uc-so2---manage-outfit)
 - [UC - SO3 - Update Outfit](#uc-so3---update-outfit)

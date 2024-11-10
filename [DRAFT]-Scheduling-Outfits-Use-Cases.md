@@ -1,10 +1,10 @@
 - [UC - SO1 - See Outfit](#uc-so1---see-outfit)
 - [UC - SO2 - Manage Outfit](#uc-so2---manage-outfit)
-- [UC - SO3 - Update Outfit](#uc-so2---update-outfit)
-- [UC - SO4 - Delete Outfit](#uc-so3---delete-outfit)
-- [UC - SO5 - Add Outfit](#uc-so1---add-outfit)
-- [UC - SO6 - Save Outfit Template](#uc-so1---save-outfit-template)
-- [UC - SO7 - Search Outfit History](#uc-so4---search-outfit-history)
+- [UC - SO3 - Update Outfit](#uc-so3---update-outfit)
+- [UC - SO4 - Delete Outfit](#uc-so4---delete-outfit)
+- [UC - SO5 - Add Outfit](#uc-so5---add-outfit)
+- [UC - SO6 - Save Outfit Template](#uc-so6---save-outfit-template)
+- [UC - SO7 - Search Outfit History](#uc-so7---search-outfit-history)
 ---
 
 ### UC-SO1 - See Outfit

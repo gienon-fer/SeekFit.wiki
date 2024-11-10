@@ -90,7 +90,7 @@ Shortcuts to use case specifications:
 
 # Scheduling outfits
 
-Short description maybe
+This part is specifically used with calendar API, helping to arrange different outfits for every day of the week, as well as deleting, updating, or even saving outfit templates for future use.
 
 ## Scheduling outfits use case diagram
 ![](https://github.com/TeaWhoYou/SeekFit/blob/main/docs/images/UCD-managing-outfits-in-calendar.jpg)

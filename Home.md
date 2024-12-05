@@ -7,6 +7,6 @@
 - Rapo Tia
 - Rotan Kyrylo
 - Rotar Cristian
-- Zalesinska Anna
+- Zalesińska Anna
 ### Professor
 - Sruk Vlado
